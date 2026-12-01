@@ -81,7 +81,7 @@ export default {
           ['2008 · 2011', 'Two mandolin recitals (Seongnam Arts Center, Baekseok Art Hall)'],
           ['2009–', 'Director, Animato Mandolin Ensemble'],
           ['2009–2011', 'M.A. in Instrumental Music (mandolin), Graduate School of Music, Baekseok University'],
-          ['Plays', 'Mandolin, mandocello, classical guitar'],
+          ['Plays', 'Mandolin, mandocello, violin'],
         ],
         note: null,
       },

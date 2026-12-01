@@ -81,7 +81,7 @@ export default {
           ['2008 · 2011', 'Due recital per mandolino (Seongnam Arts Center, Baekseok Art Hall)'],
           ['2009–', 'Direttore dell’Animato Mandolin Ensemble'],
           ['2009–2011', 'Laurea magistrale in Musica strumentale (mandolino), Scuola di Musica dell’Università Baekseok'],
-          ['Strumenti', 'Mandolino, mandoloncello, chitarra classica'],
+          ['Strumenti', 'Mandolino, mandoloncello, violino'],
         ],
         note: null,
       },
