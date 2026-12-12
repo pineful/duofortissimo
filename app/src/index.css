@@ -10,8 +10,9 @@
   --ink: #142033;
   --ink-soft: #25334a;
   --muted: #55606f;
-  --muted-2: #6a7280;
-  --accent: #8a6a2f;
+  /* 보조 글자·금색 글자는 WCAG AA(4.5:1)를 넘기도록 종이(#f5f1e8)와 종이2(#ede6d6) 양쪽에서 어둡기를 맞췄습니다. */
+  --muted-2: #5f6773;
+  --accent: #7f5c1e;
   --gold: #c5a15a;
   --navy: #142033;
   --rule: rgba(20, 32, 51, 0.24);
@@ -97,7 +98,7 @@ blockquote {
   margin: 0;
 }
 ::selection {
-  background: rgba(138, 106, 47, 0.16);
+  background: rgba(127, 92, 30, 0.16);
 }
 :focus-visible {
   outline: 1px solid var(--accent);
@@ -205,7 +206,7 @@ blockquote {
 }
 .mast-mail {
   color: var(--accent);
-  border: 1px solid rgba(138, 106, 47, 0.42);
+  border: 1px solid rgba(127, 92, 30, 0.42);
   padding: 6px 14px;
   letter-spacing: 0.1em;
   transition: background 0.3s, color 0.3s;
@@ -279,7 +280,7 @@ blockquote {
   color: var(--ink);
 }
 .cover h1 span {
-  color: #b08a45;
+  color: #876628;
   padding-left: 0.06em;
 }
 .standfirst {
@@ -327,7 +328,7 @@ blockquote {
   stroke-linejoin: round;
 }
 .duo-trace .t-mand {
-  stroke: #b08a45;
+  stroke: #876628;
   opacity: 0.92;
 }
 .duo-trace .t-guit {
@@ -887,7 +888,7 @@ blockquote {
   padding-left: 10px;
 }
 .prog-item.is-on {
-  background: rgba(138, 106, 47, 0.06);
+  background: rgba(127, 92, 30, 0.06);
   padding-left: 10px;
 }
 .prog-no {
@@ -1402,7 +1403,7 @@ blockquote {
 .spread--contact h2 em {
   font-style: normal;
   color: var(--accent);
-  box-shadow: inset 0 -0.16em 0 rgba(138, 106, 47, 0.16);
+  box-shadow: inset 0 -0.16em 0 rgba(127, 92, 30, 0.16);
 }
 .reply-card {
   padding: clamp(24px, 3.4vw, 38px);
