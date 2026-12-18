@@ -18,12 +18,27 @@ function Programme() {
       <div className="plate">
         <div className="plate-frame">
           {playing ? (
-            <iframe
-              src={`https://www.youtube-nocookie.com/embed/${active.id}?autoplay=1&rel=0&modestbranding=1`}
-              title={`${copy.title} ${copy.sub}`.trim()}
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; compute-pressure"
-              allowFullScreen
-            />
+            active.videoSrc ? (
+              /* 사이트에 올린 MP4(ROTC 축하연주)는 유튜브 대신 이 자리에서 바로 재생합니다. */
+              <video
+                key={active.id}
+                className="plate-video"
+                src={active.videoSrc}
+                poster={active.poster}
+                title={`${copy.title} ${copy.sub}`.trim()}
+                controls
+                playsInline
+                preload="metadata"
+                autoPlay
+              />
+            ) : (
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${active.id}?autoplay=1&rel=0&modestbranding=1`}
+                title={`${copy.title} ${copy.sub}`.trim()}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; compute-pressure"
+                allowFullScreen
+              />
+            )
           ) : (
             <button
               type="button"
@@ -31,7 +46,7 @@ function Programme() {
               onClick={() => setPlaying(true)}
               aria-label={`${copy.title} — ${c.ui.play}`}
             >
-              <img src={active.thumb} alt="" />
+              <img src={active.thumb || active.poster} alt="" />
               <span className="plate-numeral">{active.no}</span>
               <span className="plate-play">
                 <PlayIcon />

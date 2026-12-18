@@ -105,10 +105,25 @@ export default {
 
   programme: {
     folio: 'Programme',
-    title: '留在舞台上的三场演奏',
-    standfirst: '2026 年 10 月 10 日吉他演奏会上演奏的两首曲子，以及 9 月 1 日在宝亭洞咖啡馆街的露天演出。在列表中选择曲目，就在这里播放。',
+    title: '留在舞台上的五段演奏',
+    standfirst:
+      '2026 年 12 月 17 日大韩民国 ROTC 首尔北部支部定期大会暨第 14、15 任会长就任仪式上的两首祝贺演奏，10 月 10 日吉他演奏会的两首曲子，以及 9 月 1 日在宝亭洞咖啡馆街的露天演出。在列表中选择曲目，就在这里播放。',
     listHead: 'Programme',
     videos: [
+      {
+        title: 'Valtzer Fantastico',
+        sub: '幻想圆舞曲 · ROTC 祝贺演奏',
+        composer: 'E. Marucelli',
+        length: '6 分 5 秒',
+        place: '大韩民国 ROTC 首尔北部支部定期大会暨会长就任仪式 祝贺演奏',
+      },
+      {
+        title: 'Santa Claus March',
+        sub: '圣诞老人进行曲 · ROTC 祝贺演奏',
+        composer: 'F. Vokoun',
+        length: '1 分 10 秒',
+        place: '同一场祝贺演奏',
+      },
       {
         title: 'Valtzer Fantastico',
         sub: '幻想圆舞曲',
@@ -210,6 +225,11 @@ export default {
     pastLabel: '过往舞台',
     stages: [
       {
+        what: '大韩民国ROTC首尔北部支部定期大会暨第14、15任会长就任仪式',
+        where: '祝贺演奏 Valtzer Fantastico、Santa Claus March',
+        city: '首尔',
+      },
+      {
         what: '崇实大学曼陀铃管弦乐团校友演奏团 吉他演奏会',
         where: "演奏 Granada、L'encouragement、Valtzer Fantastico、Santa Claus March",
         city: '首尔',
@@ -225,14 +245,9 @@ export default {
         city: '龙仁',
       },
     ],
-    upcoming: {
-      stamp: '预告',
-      date: '2026.12.17',
-      weekday: '（周四）',
-      title: '大韩民国ROTC首尔北部支部定期大会暨第14、15任会长就任仪式',
-      role: '祝贺演奏',
-      venue: 'Terarium Seoul',
-      place: '首尔 芦原区 · 下溪站',
+    upcoming: null,
+    upcomingNote: {
+      stamp: '下一个舞台',
       note: '确定的日程会先刊登在本页，也会用邮件告知需要的朋友。',
       link: '订阅消息',
     },

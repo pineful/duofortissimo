@@ -106,11 +106,25 @@ export default {
 
   programme: {
     folio: 'Programme',
-    title: '무대에서 남긴 세 편의 연주',
+    title: '무대에서 남긴 다섯 편의 연주',
     standfirst:
-      '2026년 10월 10일 기타발표회에서 연주한 두 곡과, 9월 1일 보정동 카페거리에서 선 야외 버스킹입니다. 목록에서 곡을 고르면 이 자리에서 재생됩니다.',
+      '2026년 12월 17일 대한민국 ROTC 서울북부지회 정기총회 및 제14·15대 회장 이·취임식 축하연주에서 연주한 두 곡, 10월 10일 기타발표회의 두 곡, 그리고 9월 1일 보정동 카페거리 야외 버스킹입니다. 목록에서 곡을 고르면 이 자리에서 재생됩니다.',
     listHead: 'Programme',
     videos: [
+      {
+        title: 'Valtzer Fantastico',
+        sub: '환상적인 왈츠 · ROTC 축하연주',
+        composer: 'E. Marucelli',
+        length: '6분 5초',
+        place: '대한민국 ROTC 서울북부지회 정기총회 및 제14·15대 회장 이·취임식 축하연주',
+      },
+      {
+        title: 'Santa Claus March',
+        sub: '산타클로스 행진곡 · ROTC 축하연주',
+        composer: 'F. Vokoun',
+        length: '1분 10초',
+        place: '같은 자리, 축하연주',
+      },
       {
         title: 'Valtzer Fantastico',
         sub: '환상적인 왈츠',
@@ -213,6 +227,11 @@ export default {
     pastLabel: '지난 무대',
     stages: [
       {
+        what: '대한민국 ROTC 서울북부지회 정기총회 및 제14·15대 회장 이·취임식',
+        where: 'Valtzer Fantastico, Santa Claus March 축하연주',
+        city: '서울',
+      },
+      {
         what: '숭실대학교 만돌린오케스트라 동문연주단 기타발표회',
         where: "Granada, L'encouragement, Valtzer Fantastico, Santa Claus March 연주",
         city: '서울',
@@ -224,14 +243,9 @@ export default {
       },
       { what: '보정동 카페거리 버스킹', where: 'Valtzer Fantastico, Santa Claus March', city: '용인' },
     ],
-    upcoming: {
-      stamp: '예정',
-      date: '2026.12.17',
-      weekday: '(목)',
-      title: '대한민국 ROTC 서울북부지회 정기총회 및 제14·15대 회장 이·취임식',
-      role: '축하연주',
-      venue: '테라리움 서울',
-      place: '서울 노원구 · 하계역',
+    upcoming: null,
+    upcomingNote: {
+      stamp: '다음 무대',
       note: '확정된 연주 일정은 이 자리에 먼저 올리고, 필요하신 분께는 메일로도 알려 드립니다.',
       link: '소식 받아 보기',
     },

@@ -81,6 +81,7 @@ app/
       og-image-v3.jpg     공유 미리보기 1200×630 (og:image·twitter:image, 저장소 루트 /og-image-v3.jpg)
       og-image-v2.jpg     이전 공유 미리보기 (v3로 덮어씀, 같은 1200×630)
       photos/             2026년 9월 2일 문경 공연 사진(웹용 WebP)
+      videos/             사이트에 올린 연주 영상(도판 I·II, 2026.12.17 ROTC 축하연주) — 720p MP4와 포스터 JPG
       yt-*.jpg            유튜브 영상 썸네일
       yt-ens-*.jpg        함께하는 앙상블 대표 영상 썸네일
     robots.txt  sitemap.xml  CNAME  favicon-*.png  apple-touch-icon.png
@@ -98,13 +99,16 @@ scripts/
 { title: 'Valtzer Fantastico', sub: '환상적인 왈츠', composer: 'E. Marucelli', length: '6분 27초', place: '숭실대학교 …' }
 
 // media.js 의 videos 항목 (순서가 같아야 합니다)
-{ id: '유튜브영상ID', no: 'I', thumb: '/assets/yt-....jpg', date: '2026.10.10' }
+{ id: '유튜브영상ID', no: 'III', thumb: '/assets/yt-....jpg', date: '2026.10.10' }
+// 사이트에 올린 MP4(도판 I·II ROTC 축하연주)는 유튜브 ID 대신 videoSrc·poster를 둡니다.
+// Programme.jsx는 videoSrc가 있는 항목을 <video controls playsinline preload="metadata" poster>로 재생합니다.
+{ id: 'rotc-valtzer', no: 'I', videoSrc: '/assets/videos/rotc-20261217-valtzer.mp4', poster: '/assets/videos/rotc-20261217-valtzer-poster.jpg', date: '2026.12.17' }
 ```
 
 - `media.photos.members[]`: 연주자 프로필 사진 경로
 - `media.photos.gallery[]`: 무대 사진 경로와 `pos`(`object-position`). 캡션과 대체 텍스트는 `content/*.js`의 `stage.gallery`에 있습니다.
 - `content/*.js`의 `stage.stages`: 지난 공연은 배열 맨 위에 최신순으로 넣고, `media.js`의 `stageDates` 순서도 함께 맞춥니다. 표 위의 "지난 무대" 머리글은 `stage.pastLabel`입니다.
-- `content/*.js`의 `stage.upcoming`: 예정 연주 카드입니다. `stamp`(예정 표시), `date`·`weekday`, `title`, `role`, `venue`·`place`, `note`, `link`를 채웁니다. 언어마다 날짜 표기는 `2026.12.17` 꼴로 통일하고 요일만 그 언어로 적습니다.
+- `content/*.js`의 `stage.upcoming`: 예정 연주 카드입니다. `stamp`(예정 표시), `date`·`weekday`, `title`, `role`, `venue`·`place`, `note`, `link`를 채웁니다. 언어마다 날짜 표기는 `2026.12.17` 꼴로 통일하고 요일만 그 언어로 적습니다. 예정된 무대가 없으면 `upcoming: null`로 두고 `upcomingNote`(`stamp`, `note`, `link`)만 남깁니다 — Stage.jsx는 날짜 카드 대신 「다음 무대」 안내 상자만 보여 줍니다.
 - `content/*.js`의 `ensembles`: 연주 섹션 끝의 「함께하는 앙상블」 블록입니다. `items[0]`은 숭실 만돌린오케스트라 동문연주단 하나이고, 순서가 `media.js`의 `ensembles`와 같아야 합니다. 단체명·소개가 먼저 오고 그 아래(데스크톱은 단체명·소개가 왼쪽, 영상이 오른쪽)에 영상 플레이어가 `items[].videos` 순서대로 쌓입니다. 영상 ID·썸네일·채널 주소와 채널 핸들은 `media.js`에, 단체명·소개·사실 항목·영상 이름표(`tag`)·제목·부제·설명(`meta`)은 `content/*.js`에 있습니다.
 - 플레이어 하나를 누르면 나머지 플레이어는 썸네일로 돌아갑니다(한 번에 한 영상만 재생).
 - 언어를 하나 더 넣으려면 `content/`에 파일을 만들고 `content/index.js`의 `LOCALES`에 넣습니다. `index.css`의 언어별 활자 규칙도 함께 손봅니다.
@@ -123,6 +127,21 @@ scripts/
 | L'encouragement, Op. 34 · F. Sor | `rASIXVtzvPo` | 2026/10/10 기타 발표회 실황 중 41:46부터 (전체 1시간 30분, 이철규·서민석) |
 
 영상을 바꿀 때는 `media.js`의 `ensembles[].videos[i].id`(대목부터 틀 영상은 `start`에 초)와 썸네일 파일(`public/assets/yt-ens-*.jpg`)을 함께 바꾸고, 이름표·제목·부제·설명은 여덟 언어의 `ensembles.items[].videos[i]`에 같은 순서로 적습니다.
+
+## 연주 영상(도판 I·II · ROTC 축하연주)
+
+2026년 12월 17일 대한민국 ROTC 서울북부지회 정기총회 및 제14·15대 회장 이·취임식 축하연주 두 편은 유튜브 임베드가 아니라
+저장소에 올린 MP4(`public/assets/videos/`)로 연주 섹션 첫 자리에서 바로 재생합니다. 둘 다 인트로 타이틀 카드(4.2초)와
+아웃트로 로고·홈페이지 카드(4.2초)를 붙여 편집했고, 아래는 웹 배포용 720p H.264(CRF 대신 목표 비트레이트) 파일입니다.
+
+| 도판 | 파일 | 길이 | 크기 | 원본 · 마스터(1080p, 미게시) |
+| --- | --- | --- | --- | --- |
+| I | `rotc-20261217-valtzer.mp4` | 6분 12초(372초) | 53.2MB | `2026_12_17_22_56.mp4` → Drive `2026년 12월 17일 ROTC 이취임식 연주` 폴더의 `DuoFortissimo_20261217_ROTC_ValtzerFantastico_1080p.mp4` |
+| II | `rotc-20261217-santa.mp4` | 1분 17.5초(77.5초) | 13.9MB | `2026_12_17_22_55.mp4` → 같은 폴더의 `DuoFortissimo_20261217_ROTC_SantaClausMarch_1080p.mp4` |
+
+포스터(`rotc-20261217-valtzer-poster.jpg`·`rotc-20261217-santa-poster.jpg`)는 본편 연주 장면에서 뽑은 1280×720 프레임입니다.
+ROTC 행사 사진은 방침상 홈페이지에 올리지 않았습니다. 영상을 바꿀 때는 `public/assets/videos/`의 파일과 `media.js`의 `videoSrc`·`poster`,
+`content/*.js`의 `programme.videos` 항목(제목·부제·작곡·길이·장소)을 같은 순서로 바꿉니다.
 
 ## 이미지
 

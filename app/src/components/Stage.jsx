@@ -65,26 +65,40 @@ export default function Stage() {
           ))}
         </ol>
 
-        <Reveal className="upcoming" delay={120}>
-          <p className="upcoming-stamp">{s.upcoming.stamp}</p>
-          <div className="upcoming-body">
-            <p className="upcoming-date">
-              <time dateTime={s.upcoming.date.replace(/\./g, '-')}>{s.upcoming.date}</time>
-              <span>{s.upcoming.weekday}</span>
-            </p>
-            <h3>{s.upcoming.title}</h3>
-            <p className="upcoming-venue">
-              {s.upcoming.venue}
-              <span>{s.upcoming.place}</span>
-            </p>
-            <p className="upcoming-role">{s.upcoming.role}</p>
-            <p className="upcoming-note">{s.upcoming.note}</p>
-            <a className="text-link" href={mailto}>
-              {s.upcoming.link}
-              <ArrowIcon />
-            </a>
-          </div>
-        </Reveal>
+        {s.upcoming ? (
+          <Reveal className="upcoming" delay={120}>
+            <p className="upcoming-stamp">{s.upcoming.stamp}</p>
+            <div className="upcoming-body">
+              <p className="upcoming-date">
+                <time dateTime={s.upcoming.date.replace(/\./g, '-')}>{s.upcoming.date}</time>
+                <span>{s.upcoming.weekday}</span>
+              </p>
+              <h3>{s.upcoming.title}</h3>
+              <p className="upcoming-venue">
+                {s.upcoming.venue}
+                <span>{s.upcoming.place}</span>
+              </p>
+              <p className="upcoming-role">{s.upcoming.role}</p>
+              <p className="upcoming-note">{s.upcoming.note}</p>
+              <a className="text-link" href={mailto}>
+                {s.upcoming.link}
+                <ArrowIcon />
+              </a>
+            </div>
+          </Reveal>
+        ) : s.upcomingNote ? (
+          /* 예정된 무대가 없을 때는 날짜 카드 대신 다음 무대 소식을 받는 안내만 둡니다. */
+          <Reveal className="upcoming upcoming--open" delay={120}>
+            <p className="upcoming-stamp">{s.upcomingNote.stamp}</p>
+            <div className="upcoming-body">
+              <p className="upcoming-note">{s.upcomingNote.note}</p>
+              <a className="text-link" href={mailto}>
+                {s.upcomingNote.link}
+                <ArrowIcon />
+              </a>
+            </div>
+          </Reveal>
+        ) : null}
       </div>
     </section>
   )

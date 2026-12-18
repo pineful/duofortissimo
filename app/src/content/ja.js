@@ -105,11 +105,25 @@ export default {
 
   programme: {
     folio: 'Programme',
-    title: '舞台に残した三つの演奏',
+    title: '舞台に残した五つの演奏',
     standfirst:
-      '2026年10月10日のギター発表会で演奏した二曲と、9月1日にポジョンドンのカフェ通りで行った屋外演奏です。一覧から曲を選ぶと、この場所で再生されます。',
+      '2026年12月17日、ROTCソウル北部支部の定期総会・会長就任式で演奏した祝賀演奏の二曲、10月10日のギター発表会の二曲、そして9月1日にポジョンドンのカフェ通りで行った屋外演奏です。一覧から曲を選ぶと、この場所で再生されます。',
     listHead: 'Programme',
     videos: [
+      {
+        title: 'Valtzer Fantastico',
+        sub: '幻想のワルツ · ROTC祝賀演奏',
+        composer: 'E. Marucelli',
+        length: '6分5秒',
+        place: '大韓民国ROTCソウル北部支部 定期総会・会長就任式 祝賀演奏',
+      },
+      {
+        title: 'Santa Claus March',
+        sub: 'サンタクロース行進曲 · ROTC祝賀演奏',
+        composer: 'F. Vokoun',
+        length: '1分10秒',
+        place: '同じ舞台での祝賀演奏',
+      },
       {
         title: 'Valtzer Fantastico',
         sub: '幻想のワルツ',
@@ -212,6 +226,11 @@ export default {
     pastLabel: 'これまでの舞台',
     stages: [
       {
+        what: '大韓民国ROTCソウル北部支部 定期総会・第14・15代会長就任式',
+        where: 'Valtzer Fantastico、Santa Claus March を祝賀演奏',
+        city: 'ソウル',
+      },
+      {
         what: '崇実大学マンドリンオーケストラ同窓演奏団 ギター発表会',
         where: "Granada、L'encouragement、Valtzer Fantastico、Santa Claus March を演奏",
         city: 'ソウル',
@@ -227,14 +246,9 @@ export default {
         city: '龍仁',
       },
     ],
-    upcoming: {
-      stamp: '予定',
-      date: '2026.12.17',
-      weekday: '（木）',
-      title: '大韓民国ROTCソウル北部支部 定期総会・第14・15代会長就任式',
-      role: '祝賀演奏',
-      venue: 'テラリウム・ソウル',
-      place: 'ソウル 蘆原区 · 下溪駅',
+    upcoming: null,
+    upcomingNote: {
+      stamp: '次の舞台',
       note: '確定した日程はこのページに先に掲載し、ご希望の方にはメールでもお送りします。',
       link: 'お知らせを受け取る',
     },

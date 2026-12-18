@@ -105,11 +105,25 @@ export default {
 
   programme: {
     folio: 'Programme',
-    title: 'Tre esecuzioni lasciate dal palco',
+    title: 'Cinque esecuzioni lasciate dal palco',
     standfirst:
-      'Due brani dal recital di chitarra del 10 ottobre 2026 e un’esibizione all’aperto nella via dei caffè di Bojeong-dong, il 1° settembre. Scegliendo un brano dall’elenco, si ascolta qui.',
+      'Due brani dall’esibizione augurale alla cerimonia di passaggio di presidenza della sezione nord di Seul dell’ROTC del 17 dicembre 2026, due dal recital di chitarra del 10 ottobre e un’esibizione all’aperto nella via dei caffè di Bojeong-dong il 1° settembre. Scegliendo un brano dall’elenco, si ascolta qui.',
     listHead: 'Programme',
     videos: [
+      {
+        title: 'Valtzer Fantastico',
+        sub: 'Valzer fantastico · Esibizione augurale ROTC',
+        composer: 'E. Marucelli',
+        length: '6 min 5 s',
+        place: 'Assemblea annuale della sezione nord di Seul dell’ROTC, esibizione augurale',
+      },
+      {
+        title: 'Santa Claus March',
+        sub: 'La marcia di Santa Claus · Esibizione augurale ROTC',
+        composer: 'F. Vokoun',
+        length: '1 min 10 s',
+        place: 'La stessa occasione',
+      },
       {
         title: 'Valtzer Fantastico',
         sub: 'Valzer fantastico',
@@ -212,6 +226,11 @@ export default {
     pastLabel: 'Palchi passati',
     stages: [
       {
+        what: 'Assemblea annuale della sezione nord di Seul dell’ROTC e passaggio di presidenza dal 14º al 15º presidente',
+        where: 'Valtzer Fantastico, Santa Claus March, esibizione augurale',
+        city: 'Seul',
+      },
+      {
         what: 'Recital di chitarra dell’Ensemble di mandolini Soongsil',
         where: "Granada, L'encouragement, Valtzer Fantastico, Santa Claus March",
         city: 'Seul',
@@ -227,14 +246,9 @@ export default {
         city: 'Yongin',
       },
     ],
-    upcoming: {
-      stamp: 'In programma',
-      date: '2026.12.17',
-      weekday: '(gio)',
-      title: 'Assemblea annuale della sezione nord di Seul dell’ROTC della Repubblica di Corea e passaggio di presidenza dal 14º al 15º presidente',
-      role: 'Esibizione augurale',
-      venue: 'Terarium Seoul',
-      place: 'Nowon-gu, Seul · stazione di Hagye',
+    upcoming: null,
+    upcomingNote: {
+      stamp: 'Prossimo palco',
       note: 'Le date confermate compaiono qui per prime e, a chi le desidera, arrivano anche per e-mail.',
       link: 'Ricevi le novità',
     },

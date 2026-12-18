@@ -105,11 +105,25 @@ export default {
 
   programme: {
     folio: 'Programme',
-    title: 'Drei Aufnahmen von der Bühne',
+    title: 'Fünf Aufnahmen von der Bühne',
     standfirst:
-      'Zwei Stücke vom Gitarrenkonzert am 10. Oktober 2026 und ein Auftritt unter freiem Himmel in der Cafégasse von Bojeong-dong am 1. September. Wählen Sie ein Stück aus der Liste, so erklingt es an dieser Stelle.',
+      'Zwei Stücke vom Festkonzert bei der Amtsübergabe der ROTC-Sektion Seoul-Nord am 17. Dezember 2026, zwei vom Gitarrenkonzert am 10. Oktober und ein Auftritt unter freiem Himmel in der Cafégasse von Bojeong-dong am 1. September. Wählen Sie ein Stück aus der Liste, so erklingt es an dieser Stelle.',
     listHead: 'Programme',
     videos: [
+      {
+        title: 'Valtzer Fantastico',
+        sub: 'Fantastischer Walzer · Festkonzert beim ROTC',
+        composer: 'E. Marucelli',
+        length: '6 Min. 5 Sek.',
+        place: 'Jahreshauptversammlung der ROTC-Sektion Seoul-Nord, Festkonzert',
+      },
+      {
+        title: 'Santa Claus March',
+        sub: 'Weihnachtsmann-Marsch · Festkonzert beim ROTC',
+        composer: 'F. Vokoun',
+        length: '1 Min. 10 Sek.',
+        place: 'Derselbe Anlass',
+      },
       {
         title: 'Valtzer Fantastico',
         sub: 'Fantastischer Walzer',
@@ -212,6 +226,11 @@ export default {
     pastLabel: 'Vergangene Bühnen',
     stages: [
       {
+        what: 'Jahreshauptversammlung der ROTC-Sektion Seoul-Nord und Amtsübergabe vom 14. an den 15. Präsidenten',
+        where: 'Valtzer Fantastico, Santa Claus March, Festkonzert',
+        city: 'Seoul',
+      },
+      {
         what: 'Gitarrenkonzert des Ehemaligenensembles des Mandolinenorchesters der Soongsil-Universität',
         where: "Granada, L'encouragement, Valtzer Fantastico, Santa Claus March",
         city: 'Seoul',
@@ -227,15 +246,9 @@ export default {
         city: 'Yongin',
       },
     ],
-    upcoming: {
-      stamp: 'Geplant',
-      date: '2026.12.17',
-      weekday: '(Do)',
-      title:
-        'Jahreshauptversammlung der Sektion Seoul-Nord des ROTC der Republik Korea und Amtsübergabe vom 14. an den 15. Präsidenten',
-      role: 'Festkonzert',
-      venue: 'Terarium Seoul',
-      place: 'Nowon-gu, Seoul · U-Bahnhof Hagye',
+    upcoming: null,
+    upcomingNote: {
+      stamp: 'Nächste Bühne',
       note: 'Bestätigte Termine erscheinen zuerst an dieser Stelle; wer sie erhalten möchte, bekommt sie auch per E-Mail.',
       link: 'Neuigkeiten erhalten',
     },

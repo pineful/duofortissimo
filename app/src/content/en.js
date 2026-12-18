@@ -105,11 +105,25 @@ export default {
 
   programme: {
     folio: 'Programme',
-    title: 'Three performances left from the stage',
+    title: 'Five performances left from the stage',
     standfirst:
-      'Two pieces from the guitar recital of 10 October 2026, and an outdoor busking set on the cafe street in Bojeong-dong on 1 September. Choose a piece from the list and it plays here.',
+      'Two pieces from the ROTC Seoul Northern Branch handover ceremony on 17 December 2026, two from the guitar recital of 10 October, and an outdoor busking set on the cafe street in Bojeong-dong on 1 September. Choose a piece from the list and it plays here.',
     listHead: 'Programme',
     videos: [
+      {
+        title: 'Valtzer Fantastico',
+        sub: 'Fantastic Waltz · ROTC congratulatory performance',
+        composer: 'E. Marucelli',
+        length: '6 min 5 s',
+        place: 'ROTC Seoul Northern Branch annual meeting and handover ceremony, congratulatory performance',
+      },
+      {
+        title: 'Santa Claus March',
+        sub: 'ROTC congratulatory performance',
+        composer: 'F. Vokoun',
+        length: '1 min 10 s',
+        place: 'The same occasion',
+      },
       {
         title: 'Valtzer Fantastico',
         sub: 'Fantastic Waltz',
@@ -212,6 +226,11 @@ export default {
     pastLabel: 'Past stages',
     stages: [
       {
+        what: 'ROTC Seoul Northern Branch annual meeting and handover ceremony of its 14th and 15th presidents',
+        where: 'Valtzer Fantastico, Santa Claus March, congratulatory performance',
+        city: 'Seoul',
+      },
+      {
         what: 'Soongsil mandolin alumni ensemble, guitar recital',
         where: "Granada, L'encouragement, Valtzer Fantastico, Santa Claus March",
         city: 'Seoul',
@@ -227,14 +246,9 @@ export default {
         city: 'Yongin',
       },
     ],
-    upcoming: {
-      stamp: 'Upcoming',
-      date: '2026.12.17',
-      weekday: '(Thu)',
-      title: 'Annual meeting of the ROK ROTC Seoul Northern Branch, and the handover ceremony of its 14th and 15th presidents',
-      role: 'Congratulatory performance',
-      venue: 'Terarium Seoul',
-      place: 'Nowon-gu, Seoul · Hagye Station',
+    upcoming: null,
+    upcomingNote: {
+      stamp: 'Next stage',
       note: 'Confirmed dates go up here first, and we also send them by email to anyone who would like them.',
       link: 'Get the news',
     },

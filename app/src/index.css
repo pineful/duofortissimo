@@ -782,6 +782,14 @@ blockquote {
   border: 0;
   display: block;
 }
+.plate-frame video {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  background: #141b28;
+  object-fit: contain;
+}
 .plate-btn {
   position: relative;
   display: block;
@@ -1383,6 +1391,17 @@ blockquote {
 }
 .upcoming .text-link {
   margin-top: 14px;
+}
+.upcoming--open {
+  align-items: center;
+}
+.upcoming--open .upcoming-note {
+  margin-top: 0;
+  font-size: 14px;
+  max-width: 54ch;
+}
+.upcoming--open .text-link {
+  margin-top: 10px;
 }
 
 /* ── 섭외 ───────────────────────────────────── */
