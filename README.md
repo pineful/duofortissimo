@@ -81,7 +81,7 @@ app/
       og-image-v3.jpg     공유 미리보기 1200×630 (og:image·twitter:image, 저장소 루트 /og-image-v3.jpg)
       og-image-v2.jpg     이전 공유 미리보기 (v3로 덮어씀, 같은 1200×630)
       photos/             2026년 9월 2일 문경 공연 사진(웹용 WebP)
-      videos/             사이트에 올린 연주 영상(도판 I·II, 2026.12.17 ROTC 축하연주) — 720p MP4와 포스터 JPG
+      videos/             유튜브 임베드 도판 I·II(2026.12.17 ROTC 축하연주)의 포스터 JPG
       yt-*.jpg            유튜브 영상 썸네일
       yt-ens-*.jpg        함께하는 앙상블 대표 영상 썸네일
     robots.txt  sitemap.xml  CNAME  favicon-*.png  apple-touch-icon.png
@@ -100,9 +100,8 @@ scripts/
 
 // media.js 의 videos 항목 (순서가 같아야 합니다)
 { id: '유튜브영상ID', no: 'III', thumb: '/assets/yt-....jpg', date: '2026.10.10' }
-// 사이트에 올린 MP4(도판 I·II ROTC 축하연주)는 유튜브 ID 대신 videoSrc·poster를 둡니다.
-// Programme.jsx는 videoSrc가 있는 항목을 <video controls playsinline preload="metadata" poster>로 재생합니다.
-{ id: 'rotc-valtzer', no: 'I', videoSrc: '/assets/videos/rotc-20261217-valtzer.mp4', poster: '/assets/videos/rotc-20261217-valtzer-poster.jpg', date: '2026.12.17' }
+// 도판 I·II(ROTC 축하연주)도 공식 채널 유튜브 영상이라 id와 thumb(포스터 JPG)만 둡니다.
+{ id: 'L-3BVHPrhrU', no: 'I', thumb: '/assets/videos/rotc-20261217-valtzer-poster.jpg', date: '2026.12.17' }
 ```
 
 - `media.photos.members[]`: 연주자 프로필 사진 경로
@@ -130,17 +129,17 @@ scripts/
 
 ## 연주 영상(도판 I·II · ROTC 축하연주)
 
-2026년 12월 17일 대한민국 ROTC 서울북부지회 정기총회 및 제14·15대 회장 이·취임식 축하연주 두 편은 유튜브 임베드가 아니라
-저장소에 올린 MP4(`public/assets/videos/`)로 연주 섹션 첫 자리에서 바로 재생합니다. 둘 다 인트로 타이틀 카드(4.2초)와
-아웃트로 로고·홈페이지 카드(4.2초)를 붙여 편집했고, 아래는 웹 배포용 720p H.264(CRF 대신 목표 비트레이트) 파일입니다.
+2026년 12월 17일 대한민국 ROTC 서울북부지회 정기총회 및 제14·15대 회장 이·취임식 축하연주 두 편은
+듀오 포르티시모 공식 유튜브 채널(@duofortissimo)에 올린 영상(2026-12-18 확인)을 연주 섹션 첫 자리에서
+유튜브 임베드로 바로 재생합니다.
 
-| 도판 | 파일 | 길이 | 크기 | 원본 · 마스터(1080p, 미게시) |
-| --- | --- | --- | --- | --- |
-| I | `rotc-20261217-valtzer.mp4` | 6분 12초(372초) | 53.2MB | `2026_12_17_22_56.mp4` → Drive `2026년 12월 17일 ROTC 이취임식 연주` 폴더의 `DuoFortissimo_20261217_ROTC_ValtzerFantastico_1080p.mp4` |
-| II | `rotc-20261217-santa.mp4` | 1분 17.5초(77.5초) | 13.9MB | `2026_12_17_22_55.mp4` → 같은 폴더의 `DuoFortissimo_20261217_ROTC_SantaClausMarch_1080p.mp4` |
+| 도판 | 영상 | ID | 길이 |
+| --- | --- | --- | --- |
+| I | Valtzer Fantastico (E. Marucelli) | `L-3BVHPrhrU` | 6분 12초 |
+| II | Santa Claus March (F. Vokoun) | `_QjiXEu58kg` | 1분 18초 |
 
-포스터(`rotc-20261217-valtzer-poster.jpg`·`rotc-20261217-santa-poster.jpg`)는 본편 연주 장면에서 뽑은 1280×720 프레임입니다.
-ROTC 행사 사진은 방침상 홈페이지에 올리지 않았습니다. 영상을 바꿀 때는 `public/assets/videos/`의 파일과 `media.js`의 `videoSrc`·`poster`,
+썸네일(`rotc-20261217-valtzer-poster.jpg`·`rotc-20261217-santa-poster.jpg`)은 본편 연주 장면에서 뽑은 1280×720 프레임입니다.
+ROTC 행사 사진은 방침상 홈페이지에 올리지 않았습니다. 영상을 바꿀 때는 `media.js`의 `id`·`thumb`와
 `content/*.js`의 `programme.videos` 항목(제목·부제·작곡·길이·장소)을 같은 순서로 바꿉니다.
 
 ## 이미지

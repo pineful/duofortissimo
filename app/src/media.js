@@ -44,9 +44,10 @@ export const photos = {
 }
 
 // 도판 I·II는 2026년 12월 17일 대한민국 ROTC 서울북부지회 정기총회 및 제14·15대 회장 이·취임식
-// 축하연주 실황입니다. 유튜브 임베드가 아니라 사이트에 올린 MP4(videoSrc)를 그 자리에서 바로 재생합니다.
-// (2026-12-18 편집 · 인트로 타이틀 카드 4.2초 + 본편 + 아웃트로 로고 카드 4.2초 · 웹 배포용 720p H.264)
-// 포스터(poster)는 본편 연주 장면에서 뽑은 1280×720 프레임이고, 길이는 원본 실황 길이를 적었습니다.
+// 축하연주 실황입니다. 듀오 포르티시모 공식 채널(@duofortissimo)에 올린 두 편을 유튜브 임베드로 재생합니다.
+// (2026-12-18 확인 · Valtzer Fantastico 6:12 = L-3BVHPrhrU · Santa Claus March 1:18 = _QjiXEu58kg
+//  · 같은 날 사이트에 직접 올렸던 720p MP4는 내렸습니다.)
+// 썸네일(thumb)은 본편 연주 장면에서 뽑은 1280×720 포스터 프레임입니다.
 //
 // 도판 III·IV는 2026년 10월 10일 기타발표회 실황을 듀오 포르티시모 공식 채널(@duofortissimo)에 올린 영상입니다.
 // (2026-11-26 확인 · 제목 'Valtzer Fantastico (E. Marucelli) — Duo Fortissimo | 2026.10.10 성음아트센터'·
@@ -62,20 +63,8 @@ export const photos = {
 // (이전 도판 III(6RDwFnw-o40)은 연습실 리허설 영상이라 야외 버스킹으로 잘못 소개되던 것을 2026-11-20 바로잡았고,
 //  이전 도판 I·II는 이철규 님 개인 채널의 같은 연주 영상이었다가 2026-11-26 공식 채널 1080p 영상으로 바꾼 것입니다.)
 export const videos = [
-  {
-    id: 'rotc-valtzer',
-    no: 'I',
-    videoSrc: '/assets/videos/rotc-20261217-valtzer.mp4',
-    poster: '/assets/videos/rotc-20261217-valtzer-poster.jpg',
-    date: '2026.12.17',
-  },
-  {
-    id: 'rotc-santa',
-    no: 'II',
-    videoSrc: '/assets/videos/rotc-20261217-santa.mp4',
-    poster: '/assets/videos/rotc-20261217-santa-poster.jpg',
-    date: '2026.12.17',
-  },
+  { id: 'L-3BVHPrhrU', no: 'I', thumb: '/assets/videos/rotc-20261217-valtzer-poster.jpg', date: '2026.12.17' },
+  { id: '_QjiXEu58kg', no: 'II', thumb: '/assets/videos/rotc-20261217-santa-poster.jpg', date: '2026.12.17' },
   { id: '6KDGaBLX55Y', no: 'III', thumb: '/assets/yt-6KDGaBLX55Y.jpg', date: '2026.10.10' },
   { id: '42I6Bqqb0_0', no: 'IV', thumb: '/assets/yt-42I6Bqqb0_0.jpg', date: '2026.10.10' },
   { id: 'xnnB6MzRUFA', no: 'V', thumb: '/assets/yt-xnnB6MzRUFA.jpg', date: '2026.09.01' },
