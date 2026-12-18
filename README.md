@@ -101,7 +101,7 @@ scripts/
 // media.js 의 videos 항목 (순서가 같아야 합니다)
 { id: '유튜브영상ID', no: 'III', thumb: '/assets/yt-....jpg', date: '2026.10.10' }
 // 도판 I·II(ROTC 축하연주)도 공식 채널 유튜브 영상이라 id와 thumb(포스터 JPG)만 둡니다.
-{ id: 'L-3BVHPrhrU', no: 'I', thumb: '/assets/videos/rotc-20261217-valtzer-poster.jpg', date: '2026.12.17' }
+{ id: '695KsXK_MEU', no: 'I', thumb: '/assets/videos/rotc-20261217-valtzer-poster.jpg', date: '2026.12.17' }
 ```
 
 - `media.photos.members[]`: 연주자 프로필 사진 경로
@@ -135,7 +135,7 @@ scripts/
 
 | 도판 | 영상 | ID | 길이 |
 | --- | --- | --- | --- |
-| I | Valtzer Fantastico (E. Marucelli) | `L-3BVHPrhrU` | 6분 12초 |
+| I | Valtzer Fantastico (E. Marucelli) | `695KsXK_MEU` | 6분 12초 |
 | II | Santa Claus March (F. Vokoun) | `_QjiXEu58kg` | 1분 18초 |
 
 썸네일(`rotc-20261217-valtzer-poster.jpg`·`rotc-20261217-santa-poster.jpg`)은 본편 연주 장면에서 뽑은 1280×720 프레임입니다.
